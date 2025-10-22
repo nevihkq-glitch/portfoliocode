@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #a05a19;
+  font-family: Arial, sans-serif;
+  color: white;
+  transition: background-color 0.4s ease;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  min-height: 100vh;
+}
+
+
+.header {
+  grid-column: 1 / -1;
+  background-color: #3b1a07;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 90px;
+  flex-wrap: wrap;
+  transition: background-color 0.4s ease;
+}
+
+.logo {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+
+.main-section {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+  padding: 40px 60px;
+  gap: 20px;
+}
+
+.profile {
+  grid-column: 2 / 5;
+  display: flex;
+  justify-content: center;
+}
+
+.profile img {
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  transition: transform 0.6s ease;
+}
+
+.profile img:hover {
+  transform: rotate(360deg);
+}
+
+.text-content {
+  grid-column: 6 / 12;
+}
+
+.text-content h2 {
+  font-size: 2rem;
+  color: #ffe6b3;
+}
+
+.text-content h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.text-content p {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.text-content blockquote {
+  font-style: italic;
+  font-size: 2rem;
+  color: #fff;
+  padding-top: 20px;
+}
+
+
+.footer-box {
+  grid-column: 1 / -1;
+  background-color: #3b1a07; 
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-top: 3px solid #a05a19;
+  text-align: center;
+}
+
+
+@media (max-width: 200px) {
+  body { background-color: #4b0082; }
+  .header, .footer-box { background-color: #6a0dad; }
+}
+
+@media (min-width: 201px) and (max-width: 300px) {
+  body { background-color: #006400; }
+  .header, .footer-box { background-color: #228b22; }
+}
+
+@media (min-width: 301px) and (max-width: 400px) {
+  body { background-color: #191970; }
+  .header, .footer-box { background-color: #1e90ff; }
+}
+
+@media (min-width: 401px) and (max-width: 500px) {
+  body { background-color: #8b0000; }
+  .header, .footer-box { background-color: #ff4500; }
+}
+
+@media (min-width: 501px) and (max-width: 600px) {
+  body { background-color: #b8860b; }
+  .header, .footer-box { background-color: #ffd700; }
+}
+
+@media (min-width: 601px) and (max-width: 700px) {
+  body { background-color: #2f4f4f; }
+  .header, .footer-box { background-color: #20b2aa; }
+}
+
+@media (min-width: 701px) and (max-width: 800px) {
+  body { background-color: #483d8b; }
+  .header, .footer-box { background-color: #7b68ee; }
+}
+
+@media (min-width: 801px) and (max-width: 900px) {
+  body { background-color: #a0522d; }
+  .header, .footer-box { background-color: #cd853f; }
+}
+
+@media (min-width: 901px) and (max-width: 1000px) {
+  body { background-color: #5f9ea0; }
+  .header, .footer-box { background-color: #4682b4; }
+}
+
+@media (min-width: 1001px) and (max-width: 1100px) {
+  body { background-color: #556b2f; }
+  .header, .footer-box { background-color: #6b8e23; }
+}
+
+@media (min-width: 1101px) and (max-width: 1200px) {
+  body { background-color: #8b4513; }
+  .header, .footer-box { background-color: #d2691e; }
+}
+
+@media (min-width: 1201px) and (max-width: 1300px) {
+  body { background-color: #2e8b57; }
+  .header, .footer-box { background-color: #3cb371; }
+}
+
+
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .main-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .profile {
+    grid-column: 1 / -1;
+  }
+
+  .text-content {
+    grid-column: 1 / -1;
+  }
+
+  .profile img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .footer-box {
+    height: 70px;
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
