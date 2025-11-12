@@ -52,7 +52,7 @@ body {
 }
 
 .nav-links a:hover {
-  color: #ffcc00;
+  color: #ff3c00;
 }
 
 
@@ -125,7 +125,7 @@ body {
   font-size: 1.1rem;
   font-weight: 500;
   letter-spacing: 0.5px;
-  border-top: 3px solid #a05a19;
+  
   text-align: center;
 }
 
@@ -225,5 +225,51 @@ body {
     height: 70px;
     font-size: 1rem;
     padding: 10px;
+  }
+}
+
+/* Hamburger icon */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100px;
+    right: 30px;
+    background-color: #3b1a07;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    margin: 10px 0;
   }
 }

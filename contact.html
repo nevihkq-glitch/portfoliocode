@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-color: #043f3c;
+    }
+    .header, .footer-box {
+      background-color: #0e7e53; 
+    }
+
+    .main-section {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      align-items: center;
+      padding: 40px 60px;
+      gap: 20px;
+    }
+
+    .profile {
+      grid-column: 2 / 5;
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile img {
+      width: 330px;
+      height: 330px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .profile img:hover {
+      transform: rotate(360deg);
+    }
+
+    .contact-info {
+      grid-column: 6 / 12;
+      color: white;
+    }
+
+    .contact-info h2 {
+      color: #ffb703;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    .contact-info p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .contact-info a {
+      color: #ffb703;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+      color: #ffb703;
+    }
+
+    blockquote {  
+      font-style: italic;
+      margin-top: 15px;
+      font-size: 1.2rem;
+    }
+
+    @media (max-width: 900px) {
+      .main-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .profile {
+        grid-column: 1 / -1;
+      }
+
+      .contact-info {
+        grid-column: 1 / -1;
+      }
+
+      .profile img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+
+    /* --- Hamburger Menu Styles --- */
+    .hamburger {
+      display: none;
+      font-size: 2rem;
+      cursor: pointer;
+      color: white;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100px;
+        right: 30px;
+        background-color: #0e7e53;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <header class="header">
+      <h1 class="logo">CONTACT ME</h1>
+
+      <!-- Hamburger button -->
+      <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </header>
+
+    <section class="main-section">
+      <div class="profile">
+        <img src="khiven.png" alt="Khiven Quiroquiro" />
+      </div>
+
+      <div class="contact-info">
+        <h2>Let’s Connect!</h2>
+        
+        <p><strong>Email:</strong> 
+          <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank">
+            khiven@example.com
+          </a>
+        </p>
+
+        <p><strong>Facebook:</strong> 
+          <a href="https://www.facebook.com/share/1BRp3wmtp1/" target="_blank">
+            Khiven Quiroquiro
+          </a>
+        </p>
+
+        <p><strong>Phone:</strong> +63 912 345 6789</p>
+
+        <blockquote>"Your message matters — let’s build something together!"</blockquote>
+      </div>
+    </section>
+
+    <div class="footer-box">
+      <p>&copy; 2025 Khiven Quiroquiro | All Rights Reserved</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector(".nav-links").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
